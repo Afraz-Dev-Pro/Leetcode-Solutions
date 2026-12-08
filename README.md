@@ -18,4 +18,12 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
