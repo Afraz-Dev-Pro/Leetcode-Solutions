@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
@@ -34,4 +35,12 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Afraz-Dev-Pro/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
